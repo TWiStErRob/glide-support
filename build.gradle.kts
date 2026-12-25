@@ -1,3 +1,10 @@
+buildscript {
+	dependencies {
+		// Align AGP's built-in Kotlin with the project's Kotlin version.
+		classpath(libs.kotlin.gradlePlugin)
+	}
+}
+
 plugins {
 	alias(libs.plugins.agp)
 }
@@ -34,7 +41,6 @@ android {
 		targetSdk = 35
 		versionCode = 1
 		versionName = "0.1"
-		multiDexEnabled = true
 		vectorDrawables.useSupportLibrary = true
 		proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
 	}
